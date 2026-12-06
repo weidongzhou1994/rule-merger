@@ -826,6 +826,37 @@
   behavior: classical
   upstream: *microsoft_upstream
 
+# amazon (域名与经典规则)
+- path: output/amazon.mrs
+  format: mrs
+  behavior: classical
+  upstream: &amazon_upstream
+    semporia_amazon:
+      type: http
+      url: https://github.com/Semporia/Clash/raw/master/Rule/Amazon.yaml
+      format: yaml
+      behavior: classical
+
+- path: output/amazon.yaml
+  format: yaml
+  behavior: classical
+  upstream: *amazon_upstream
+
+- path: output/amazon.json
+  format: json
+  behavior: sing-box
+  upstream: *amazon_upstream
+
+- path: output/amazon.srs
+  format: srs
+  behavior: sing-box
+  upstream: *amazon_upstream
+
+- path: output/amazon.list
+  format: list
+  behavior: classical
+  upstream: *amazon_upstream
+
 # lan@ip
 - path: output/lan@ip.mrs
   format: mrs
