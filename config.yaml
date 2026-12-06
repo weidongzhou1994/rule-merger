@@ -667,7 +667,7 @@
     # 1. 优先：DustinWin IP 规则
     dustinwin_netflix_ip:
       type: http
-      url: https://raw.githubusercontent.com/DustinWin/ios_rule_script/e9330ca79db3db6b6f5bc782e0aee44302f1b8c3/rule/Clash/Netflix/Netflix_IP.txt
+      url: https://raw.githubusercontent.com/DustinWin/geoip/refs/heads/ips/netflixip.list
       format: text
       behavior: ipcidr
 
