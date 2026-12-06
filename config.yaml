@@ -732,20 +732,20 @@
   behavior: classical
   upstream: *ai_upstream
 
-# github (MetaCubeX 域名规则)
+# github (修复 404 链接，换用 MetaCubeX 数据源)
 - path: output/github.mrs
   format: mrs
   behavior: domain
   upstream: &github_upstream
-    DustinWin_github:
+    metacubex_github:
       type: http
-      url: https://raw.githubusercontent.com/DustinWin/ios_rule_script/refs/heads/master/rule/Clash/GitHub/GitHub.yaml
+      url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/github.yaml
       format: yaml
-      behavior: classical
+      behavior: domain
 
 - path: output/github.yaml
   format: yaml
-  behavior: classical
+  behavior: domain
   upstream: *github_upstream
 
 - path: output/github.json
@@ -760,7 +760,7 @@
 
 - path: output/github.list
   format: list
-  behavior: classical
+  behavior: domain
   upstream: *github_upstream
 
 # steam (域名规则，用于商店、社区等)
@@ -826,20 +826,20 @@
   behavior: classical
   upstream: *microsoft_upstream
 
-# amazon (域名与经典规则)
+# amazon (域名规则，使用 MetaCubeX 的 geosite)
 - path: output/amazon.mrs
   format: mrs
-  behavior: classical
+  behavior: domain
   upstream: &amazon_upstream
-    semporia_amazon:
+    metacubex_amazon:
       type: http
       url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/amazon.yaml
       format: yaml
-      behavior: classical
+      behavior: domain
 
 - path: output/amazon.yaml
   format: yaml
-  behavior: classical
+  behavior: domain
   upstream: *amazon_upstream
 
 - path: output/amazon.json
@@ -854,7 +854,7 @@
 
 - path: output/amazon.list
   format: list
-  behavior: classical
+  behavior: domain
   upstream: *amazon_upstream
 
 # lan@ip
