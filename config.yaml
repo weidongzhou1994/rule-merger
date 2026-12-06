@@ -833,7 +833,7 @@
   upstream: &amazon_upstream
     semporia_amazon:
       type: http
-      url: https://github.com/Semporia/Clash/raw/master/Rule/Amazon.yaml
+      url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/refs/heads/meta/geo/geosite/amazon.yaml
       format: yaml
       behavior: classical
 
