@@ -664,11 +664,10 @@
   format: mrs
   behavior: ipcidr
   upstream: &netflix_ip_upstream
-    # 1. 优先：DustinWin IP 规则
-    dustinwin_netflix_ip:
+    metacubex_netflix_ip:
       type: http
-      url: https://raw.githubusercontent.com/DustinWin/geoip/refs/heads/ips/netflixip.list
-      format: text
+      url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.yaml
+      format: yaml
       behavior: ipcidr
 
 - path: output/netflix@ip.yaml
