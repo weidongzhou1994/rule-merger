@@ -1,9 +1,15 @@
 payload:
+  # 系统更新检测接口
   - DOMAIN,softwareupdates.amazon.com
   - DOMAIN,updates.amazon.com
   - DOMAIN,firmwareupdates.amazon.com
-  - DOMAIN,s3.amazonaws.com
+  # 固件包下载 CDN（含 Fire OS 8 新增节点）
   - DOMAIN-SUFFIX,amzdigitaldownloads.edgesuite.net
+  - DOMAIN-SUFFIX,amzdigital-a.akamaihd.net
+  - DOMAIN,d1s31zyz7dcc2d.cloudfront.net
+  - DOMAIN,d2jmp5j6kma5v6.cloudfront.net
+  - DOMAIN-SUFFIX,ota-cloudfront.net
+  # 设备遥测与日志上报（可选）
   - DOMAIN-SUFFIX,device-metrics-us.amazon.com
   - DOMAIN-SUFFIX,device-metrics-eu.amazon.com
   - DOMAIN-SUFFIX,device-metrics.amazon.com
