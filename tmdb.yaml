@@ -1,0 +1,7 @@
+# 更新时间: 2027-01-02 04:04:27
+# 规则数量: 4
+payload:
+  - DOMAIN,fanart.tv
+  - DOMAIN,introdb.app
+  - DOMAIN,theintrodb.org
+  - DOMAIN,thetvdb.com
